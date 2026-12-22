@@ -1,0 +1,6 @@
+{
+  "name": "IAM Lab Híbrido — Governança AD e Entra ID",
+  "description": "Case de portfólio e laboratório de automação de provisionamento, governança de identidade híbrida (Active Directory + Entra ID), hardening privilegiado e detecção KQL no Microsoft Sentinel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
